@@ -1360,6 +1360,28 @@ textarea.form-control {
   display: block;
 }
 
+.accordion-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.accordion-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #ececec;
+  vertical-align: top;
+}
+
+.accordion-table tr:last-child td {
+  border-bottom: none;
+}
+
+.accordion-table td:first-child {
+  width: 44%;
+  font-weight: 500;
+  color: #2c2c2c;
+}
+
 /* ==========================================================================
    Footer & Copyright Bar
    ========================================================================== */
